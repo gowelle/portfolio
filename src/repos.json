@@ -1,5 +1,5 @@
 {
-  "snapshot": "16 Dec 2026",
+  "snapshot": "17 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -9,11 +9,11 @@
       "categoryLabel": "Developer tooling",
       "language": "Swift",
       "langColor": "#f05138",
-      "version": "v1.2.0",
-      "releaseDate": "8 Dec 2026",
-      "updated": "10 Dec 2026",
+      "version": "v1.2.1",
+      "releaseDate": "17 Dec 2026",
+      "updated": "17 Dec 2026",
       "license": "Proprietary",
-      "downloads": 273,
+      "downloads": 284,
       "downloadsNote": "GitHub Releases",
       "intro": [
         "Paddock is a native macOS app, background service and command-line tool, written in Swift, that turns a folder of projects into working <code>.test</code> sites. Park a directory once and every folder inside it is served at <code>http://&lt;folder&gt;.test</code>, with trusted HTTPS when you ask for it.",
