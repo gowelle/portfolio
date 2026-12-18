@@ -1,5 +1,5 @@
 {
-  "snapshot": "17 Dec 2026",
+  "snapshot": "18 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -13,7 +13,7 @@
       "releaseDate": "17 Dec 2026",
       "updated": "17 Dec 2026",
       "license": "Proprietary",
-      "downloads": 284,
+      "downloads": 286,
       "downloadsNote": "GitHub Releases",
       "intro": [
         "Paddock is a native macOS app, background service and command-line tool, written in Swift, that turns a folder of projects into working <code>.test</code> sites. Park a directory once and every folder inside it is served at <code>http://&lt;folder&gt;.test</code>, with trusted HTTPS when you ask for it.",
@@ -79,7 +79,7 @@
       "releaseDate": "7 Jun 2026",
       "updated": "7 Jun 2026",
       "license": "MIT",
-      "downloads": 511,
+      "downloads": 512,
       "downloadsNote": null,
       "intro": [
         "A Laravel package that wraps Beem's APIs in one consistent interface: SMS, OTP, airtime top-ups, payment checkout, collections, contacts, Moja multi-channel messaging and international SMS.",
