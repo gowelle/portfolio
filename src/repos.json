@@ -1,5 +1,5 @@
 {
-  "snapshot": "18 Dec 2026",
+  "snapshot": "19 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -13,7 +13,7 @@
       "releaseDate": "17 Dec 2026",
       "updated": "17 Dec 2026",
       "license": "Proprietary",
-      "downloads": 286,
+      "downloads": 288,
       "downloadsNote": "GitHub Releases",
       "intro": [
         "Paddock is a native macOS app, background service and command-line tool, written in Swift, that turns a folder of projects into working <code>.test</code> sites. Park a directory once and every folder inside it is served at <code>http://&lt;folder&gt;.test</code>, with trusted HTTPS when you ask for it.",
@@ -130,7 +130,7 @@
       "releaseDate": "10 Dec 2026",
       "updated": "10 Dec 2026",
       "license": "MIT",
-      "downloads": 897,
+      "downloads": 903,
       "downloadsNote": null,
       "intro": [
         "A type-safe Laravel wrapper for Flutterwave's v4 API. It covers the whole surface — charges, refunds, transfers, settlements, virtual accounts, wallets, orders, banks and mobile networks — behind PHP 8.3+ DTOs.",
@@ -182,7 +182,7 @@
       "langColor": "#777bb4",
       "version": "v2.0.0",
       "releaseDate": "21 Mar 2026",
-      "updated": "11 Dec 2026",
+      "updated": "18 Dec 2026",
       "license": "MIT",
       "downloads": 478,
       "downloadsNote": null,
