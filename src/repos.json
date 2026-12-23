@@ -1,5 +1,5 @@
 {
-  "snapshot": "22 Dec 2026",
+  "snapshot": "23 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -79,7 +79,7 @@
       "releaseDate": "7 Jun 2026",
       "updated": "7 Jun 2026",
       "license": "MIT",
-      "downloads": 530,
+      "downloads": 531,
       "downloadsNote": null,
       "intro": [
         "A Laravel package that wraps Beem's APIs in one consistent interface: SMS, OTP, airtime top-ups, payment checkout, collections, contacts, Moja multi-channel messaging and international SMS.",
@@ -130,7 +130,7 @@
       "releaseDate": "10 Dec 2026",
       "updated": "10 Dec 2026",
       "license": "MIT",
-      "downloads": 953,
+      "downloads": 955,
       "downloadsNote": null,
       "intro": [
         "A type-safe Laravel wrapper for Flutterwave's v4 API. It covers the whole surface — charges, refunds, transfers, settlements, virtual accounts, wallets, orders, banks and mobile networks — behind PHP 8.3+ DTOs.",
@@ -184,7 +184,7 @@
       "releaseDate": "21 Mar 2026",
       "updated": "18 Dec 2026",
       "license": "MIT",
-      "downloads": 490,
+      "downloads": 491,
       "downloadsNote": null,
       "intro": [
         "A Laravel package for moderating text and images with Google AI APIs. It ships validation rules, opt-in blocklists and an engine switch between the Natural Language API, Vision API and Gemini.",
@@ -235,7 +235,7 @@
       "releaseDate": "21 Mar 2026",
       "updated": "21 Mar 2026",
       "license": "MIT",
-      "downloads": 651,
+      "downloads": 652,
       "downloadsNote": null,
       "intro": [
         "Add the <code>HasSku</code> trait and Laravel e-commerce models get readable SKUs like <code>TM-TSH-ABC12345-RED-LRG</code>, generated from configurable prefixes, category accessors and variant rules.",
@@ -289,7 +289,7 @@
       "releaseDate": "21 Mar 2026",
       "updated": "21 Mar 2026",
       "license": "MIT",
-      "downloads": 1415,
+      "downloads": 1416,
       "downloadsNote": null,
       "intro": [
         "A Laravel wrapper for the Google Routes API with route calculation, N×M distance matrices and waypoint optimisation. It supports five travel modes, traffic-aware routing and Eloquent integration.",
@@ -340,7 +340,7 @@
       "releaseDate": "21 Mar 2026",
       "updated": "21 Mar 2026",
       "license": "MIT",
-      "downloads": 766,
+      "downloads": 767,
       "downloadsNote": null,
       "intro": [
         "A Laravel package for analysing text and images with Azure AI Content Safety. It includes validation rules, custom blocklists, protected-material detection, multimodal analysis and strongly typed results.",
