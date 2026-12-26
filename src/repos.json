@@ -1,5 +1,5 @@
 {
-  "snapshot": "25 Dec 2026",
+  "snapshot": "26 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -13,7 +13,7 @@
       "releaseDate": "17 Dec 2026",
       "updated": "17 Dec 2026",
       "license": "Proprietary",
-      "downloads": 293,
+      "downloads": 294,
       "downloadsNote": "GitHub Releases",
       "intro": [
         "Paddock is a native macOS app, background service and command-line tool, written in Swift, that turns a folder of projects into working <code>.test</code> sites. Park a directory once and every folder inside it is served at <code>http://&lt;folder&gt;.test</code>, with trusted HTTPS when you ask for it.",
@@ -126,9 +126,9 @@
       "categoryLabel": "Payments",
       "language": "PHP",
       "langColor": "#777bb4",
-      "version": "v3.3.0",
-      "releaseDate": "10 Dec 2026",
-      "updated": "10 Dec 2026",
+      "version": "v3.4.0",
+      "releaseDate": "26 Dec 2026",
+      "updated": "26 Dec 2026",
       "license": "MIT",
       "downloads": 956,
       "downloadsNote": null,
@@ -182,7 +182,7 @@
       "langColor": "#777bb4",
       "version": "v2.0.0",
       "releaseDate": "21 Mar 2026",
-      "updated": "18 Dec 2026",
+      "updated": "25 Dec 2026",
       "license": "MIT",
       "downloads": 492,
       "downloadsNote": null,
@@ -289,7 +289,7 @@
       "releaseDate": "21 Mar 2026",
       "updated": "21 Mar 2026",
       "license": "MIT",
-      "downloads": 1425,
+      "downloads": 1433,
       "downloadsNote": null,
       "intro": [
         "A Laravel wrapper for the Google Routes API with route calculation, N×M distance matrices and waypoint optimisation. It supports five travel modes, traffic-aware routing and Eloquent integration.",
