@@ -1,5 +1,5 @@
 {
-  "snapshot": "26 Dec 2026",
+  "snapshot": "27 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -13,7 +13,7 @@
       "releaseDate": "17 Dec 2026",
       "updated": "17 Dec 2026",
       "license": "Proprietary",
-      "downloads": 294,
+      "downloads": 295,
       "downloadsNote": "GitHub Releases",
       "intro": [
         "Paddock is a native macOS app, background service and command-line tool, written in Swift, that turns a folder of projects into working <code>.test</code> sites. Park a directory once and every folder inside it is served at <code>http://&lt;folder&gt;.test</code>, with trusted HTTPS when you ask for it.",
@@ -79,7 +79,7 @@
       "releaseDate": "7 Jun 2026",
       "updated": "7 Jun 2026",
       "license": "MIT",
-      "downloads": 532,
+      "downloads": 533,
       "downloadsNote": null,
       "intro": [
         "A Laravel package that wraps Beem's APIs in one consistent interface: SMS, OTP, airtime top-ups, payment checkout, collections, contacts, Moja multi-channel messaging and international SMS.",
@@ -126,11 +126,11 @@
       "categoryLabel": "Payments",
       "language": "PHP",
       "langColor": "#777bb4",
-      "version": "v3.4.0",
+      "version": "v3.4.1",
       "releaseDate": "26 Dec 2026",
       "updated": "26 Dec 2026",
       "license": "MIT",
-      "downloads": 956,
+      "downloads": 965,
       "downloadsNote": null,
       "intro": [
         "A type-safe Laravel wrapper for Flutterwave's v4 API. It covers the whole surface — charges, refunds, transfers, settlements, virtual accounts, wallets, orders, banks and mobile networks — behind PHP 8.3+ DTOs.",
@@ -289,7 +289,7 @@
       "releaseDate": "21 Mar 2026",
       "updated": "21 Mar 2026",
       "license": "MIT",
-      "downloads": 1433,
+      "downloads": 1435,
       "downloadsNote": null,
       "intro": [
         "A Laravel wrapper for the Google Routes API with route calculation, N×M distance matrices and waypoint optimisation. It supports five travel modes, traffic-aware routing and Eloquent integration.",
