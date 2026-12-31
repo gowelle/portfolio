@@ -1,5 +1,5 @@
 {
-  "snapshot": "30 Dec 2026",
+  "snapshot": "31 Dec 2026",
   "repos": [
     {
       "slug": "paddock",
@@ -130,7 +130,7 @@
       "releaseDate": "26 Dec 2026",
       "updated": "26 Dec 2026",
       "license": "MIT",
-      "downloads": 965,
+      "downloads": 966,
       "downloadsNote": null,
       "intro": [
         "A type-safe Laravel wrapper for Flutterwave's v4 API. It covers the whole surface — charges, refunds, transfers, settlements, virtual accounts, wallets, orders, banks and mobile networks — behind PHP 8.3+ DTOs.",
